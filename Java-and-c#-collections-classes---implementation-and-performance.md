@@ -1,17 +1,19 @@
 ## List: care about index:
-get(int Index)
-          Type:
-Java:
+The unique function is identified by the parameter of index like: get(int Index)
+    
+***
+      Type:
+     Java:
      Array: T []
      ArrayList<T>/Vector<T> (resizeable array)
-c#:Array: T []
+     c#:Array: T []
      List<T>(resizable array)
           Implement using Array(continious memory) - read more change structure less
      Time complexity
       read by index O(1)
- find: O(n)
- add: O(1) if without changing size, O(n) if need changing size
- remove: O(n)
+     find: O(n)
+     add: O(1) if without changing size, O(n) if need changing size
+     remove: O(n)
      Type:
           Java:LinkedList <T>
           c#:  LinkedList <T>
