@@ -2,7 +2,7 @@
 The unique function is identified by the parameter of index like: get(int Index)
     
 ***
-      Type:
+     Type:
      Java:
      Array: T []
      ArrayList<T>/Vector<T> (resizeable array)
